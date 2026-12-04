@@ -1,8 +1,8 @@
 class Bld < Formula
   desc "Add *bld* to your shell to interact with your Build.io applications"
   homepage "https://build.io"
-  url "https://github.com/buildio/cli/archive/refs/tags/v1.1.149.tar.gz"
-  sha256 "a2c5762f9b5f12b97a3a8aa19dee0e050ab81ebd862689d3c0693717d6f3d72b"
+  url "https://github.com/buildio/cli/archive/refs/tags/v1.1.150.tar.gz"
+  sha256 "dcc9ac487d9507fc6517110ff2aaf5d5c742642c8b1717070d1aef636c9a9df8"
   license "AGPL-3.0-or-later"
 
   DARWIN_AMD64_BINARY_MIN_VERSION = "1.1.107".freeze
@@ -13,8 +13,8 @@ class Bld < Formula
   end
 
   resource "darwin-amd64" do
-    url "https://github.com/buildio/cli/releases/download/v1.1.149/bld-darwin-amd64.zip"
-    sha256 "257afb2523eb586033d1dc9fc4b17d55d41dc535c66afa2a2be2f669b0e8f2e1"
+    url "https://github.com/buildio/cli/releases/download/v1.1.150/bld-darwin-amd64.zip"
+    sha256 "a0ccfef4a25c9b5d66f3595931b363653be71da3bb2063fa5bc0df6ae46a887e"
   end
 
   if !OS.mac? || !Hardware::CPU.intel? || version < Version.new(DARWIN_AMD64_BINARY_MIN_VERSION)
